@@ -1,19 +1,14 @@
+# Rohit Kumar Pulamarasetty — portfolio
 
-## Main files
+A small, static personal website hosted on GitHub Pages. No build step, framework, CMS or external runtime dependencies.
 
-[](https://github.com/RohitPulamarasetty/RohitPulamarasetty.github.io#main-files)
+## Edit content
 
-| File                                                                             | Purpose                                                         |
-| -------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| `index.html`                                                                   | All site content and SEO metadata                               |
-| `styles.css`,`v3.css`,`v5.css`,`final.css`,`polish.css`,`finish.css` | Layout, theme, responsive styling and refinements               |
-| `script.js`,`v3.js`                                                          | Hero + interactive ML and quant labs, gallery viewer            |
-| `motion.js`,`final.js`,`finish.js`                                         | Native/optional GSAP animation, active nav, final motion polish |
-| `assets/portrait.webp`                                                         | Your hero portrait                                              |
-| `assets/moments/*.webp`                                                        | Optimized responsive summit photos and club artwork             |
-| `assets/og-image.jpg`                                                          | Uploaded social design, optimized to 1200 × 630                |
-| `sitemap.xml`,`robots.txt`                                                   | Crawler-facing site discovery                                   |
+- **Projects:** Copy an `<article class="project">` in `index.html`, edit its description and links, and put its genuine screenshot under `assets/projects/`. Keep the project count selective.
+- **Experience, education and moments:** Edit their sections in `index.html` directly. Dates are fixed starting dates.
+- **Design:** `site.css`. The tiny `site.js` only updates the footer year.
+- **Social metadata:** Edit the page metadata and JSON-LD in `index.html`; regenerate `assets/og-image.jpg` if the identity or design changes.
 
-**Important:** Absolute URLs in HTML and sitemap currently point to `https://rohitpulamarasetty.github.io/`. If you publish on a different domain, update all canonical/OG/Twitter/schema/sitemap URLs before launch.
+Run locally with `python -m http.server 8765`, then open `http://localhost:8765`. GitHub Pages serves the root `index.html` from `main`. The canonical URL, social image, JSON-LD and sitemap currently use `https://rohitpulamarasetty.github.io/`; update all of them if a custom domain is connected.
 
-The web font and GSAP/ScrollTrigger enhancements are loaded from public CDNs. If these resources are blocked, local fallback fonts and native motion/interactions remain available. The site respects `prefers-reduced-motion`.
+Image credits: portrait and summit photographs are from the previous portfolio; Filewirl and Desktop Companion screenshots are from Rohit's public project repositories. The companion screenshot depicts the public macOS project, not a private development branch.
